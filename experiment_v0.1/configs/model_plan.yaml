@@ -1,0 +1,72 @@
+stage: experiment_v0.1
+
+do_not_train:
+  - final_success_reward_model
+  - online_agent
+  - raw_evidence_models
+
+data_policy:
+  allowed_package: /public/home/xty/workdir/wmc/data/hcwm_v04_pilot_minimal
+  allowed_training_view: strict-clean self-contained JSONL or SFT messages
+  forbidden_inputs:
+    - raw gateway logs
+    - sanitized_raw.jsonl
+    - episodes.normalized.v1.jsonl
+    - steps.v1.jsonl
+    - raw evidence
+    - request_body
+    - response_body
+    - headers
+    - audit markdown
+
+models:
+  sft_primary:
+    name: Qwen/Qwen3-Coder-30B-A3B-Instruct
+    local_path: /publicssd/xty/models/Qwen3-Coder-30B-A3B-Instruct
+    framework: LLaMA-Factory LoRA SFT
+    status: configured
+  sft_ablation:
+    name: Qwen/Qwen3-30B-A3B-Instruct
+    local_path: /publicssd/xty/models/Qwen3-30B-A3B-Instruct-2507
+    framework: LLaMA-Factory LoRA SFT
+    status: configured
+  optional_zero_shot:
+    name: Qwen/Qwen3-Coder-Next-80B-A3B-Instruct
+    local_path: /publicssd/xty/models/Qwen3-Coder-Next
+    framework: label likelihood only
+    status: planned
+  judge_only:
+    - name: 480B
+      status: zero-shot judge only
+    - name: Kimi
+      status: zero-shot judge only
+    - name: GLM
+      status: zero-shot judge only
+
+baseline_order:
+  - majority
+  - regex_heuristic
+  - tfidf_command_only
+  - tfidf_prefix_k8
+  - qwen3_coder_30b_zero_shot_label_likelihood
+
+sft_order:
+  - model: qwen3_coder_30b
+    objectives: [tool_success, next_status, intervention]
+    variants:
+      next_status: [command_only, task_command, prefix_k4_command, prefix_k8_command]
+      tool_success: [command_only, task_command, prefix_k4_command, prefix_k8_command]
+      intervention: [status_only, prefix_k8]
+  - model: qwen3_30b
+    objectives: [tool_success, next_status, intervention]
+    variants:
+      next_status: [prefix_k8_command]
+      tool_success: [prefix_k8_command]
+      intervention: [prefix_k8]
+
+slurm:
+  preferred_h100:
+    partition: gpu300
+    node: gpu8
+    gres: gpu:NVIDIAH10080GBHBM3:8
+  note: Current Slurm metadata shows com300 as CPU-only; H100 is visible on gpu8.

@@ -1,0 +1,590 @@
+{
+  "wmc_next_status_command_only_train": {
+    "file_name": "next_status/command_only/train.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "success",
+      "error",
+      "permission_denied",
+      "timeout",
+      "running"
+    ]
+  },
+  "wmc_next_status_command_only_val": {
+    "file_name": "next_status/command_only/val.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "success",
+      "error",
+      "permission_denied",
+      "timeout",
+      "running"
+    ]
+  },
+  "wmc_next_status_command_only_test": {
+    "file_name": "next_status/command_only/test.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "success",
+      "error",
+      "permission_denied",
+      "timeout",
+      "running"
+    ]
+  },
+  "wmc_next_status_task_command_train": {
+    "file_name": "next_status/task_command/train.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "success",
+      "error",
+      "permission_denied",
+      "timeout",
+      "running"
+    ]
+  },
+  "wmc_next_status_task_command_val": {
+    "file_name": "next_status/task_command/val.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "success",
+      "error",
+      "permission_denied",
+      "timeout",
+      "running"
+    ]
+  },
+  "wmc_next_status_task_command_test": {
+    "file_name": "next_status/task_command/test.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "success",
+      "error",
+      "permission_denied",
+      "timeout",
+      "running"
+    ]
+  },
+  "wmc_next_status_prefix_k4_command_train": {
+    "file_name": "next_status/prefix_k4_command/train.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "success",
+      "error",
+      "permission_denied",
+      "timeout",
+      "running"
+    ]
+  },
+  "wmc_next_status_prefix_k4_command_val": {
+    "file_name": "next_status/prefix_k4_command/val.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "success",
+      "error",
+      "permission_denied",
+      "timeout",
+      "running"
+    ]
+  },
+  "wmc_next_status_prefix_k4_command_test": {
+    "file_name": "next_status/prefix_k4_command/test.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "success",
+      "error",
+      "permission_denied",
+      "timeout",
+      "running"
+    ]
+  },
+  "wmc_next_status_prefix_k8_command_train": {
+    "file_name": "next_status/prefix_k8_command/train.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "success",
+      "error",
+      "permission_denied",
+      "timeout",
+      "running"
+    ]
+  },
+  "wmc_next_status_prefix_k8_command_val": {
+    "file_name": "next_status/prefix_k8_command/val.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "success",
+      "error",
+      "permission_denied",
+      "timeout",
+      "running"
+    ]
+  },
+  "wmc_next_status_prefix_k8_command_test": {
+    "file_name": "next_status/prefix_k8_command/test.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "success",
+      "error",
+      "permission_denied",
+      "timeout",
+      "running"
+    ]
+  },
+  "wmc_tool_success_command_only_train": {
+    "file_name": "tool_success/command_only/train.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "false",
+      "true"
+    ]
+  },
+  "wmc_tool_success_command_only_val": {
+    "file_name": "tool_success/command_only/val.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "false",
+      "true"
+    ]
+  },
+  "wmc_tool_success_command_only_test": {
+    "file_name": "tool_success/command_only/test.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "false",
+      "true"
+    ]
+  },
+  "wmc_tool_success_task_command_train": {
+    "file_name": "tool_success/task_command/train.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "false",
+      "true"
+    ]
+  },
+  "wmc_tool_success_task_command_val": {
+    "file_name": "tool_success/task_command/val.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "false",
+      "true"
+    ]
+  },
+  "wmc_tool_success_task_command_test": {
+    "file_name": "tool_success/task_command/test.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "false",
+      "true"
+    ]
+  },
+  "wmc_tool_success_prefix_k4_command_train": {
+    "file_name": "tool_success/prefix_k4_command/train.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "false",
+      "true"
+    ]
+  },
+  "wmc_tool_success_prefix_k4_command_val": {
+    "file_name": "tool_success/prefix_k4_command/val.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "false",
+      "true"
+    ]
+  },
+  "wmc_tool_success_prefix_k4_command_test": {
+    "file_name": "tool_success/prefix_k4_command/test.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "false",
+      "true"
+    ]
+  },
+  "wmc_tool_success_prefix_k8_command_train": {
+    "file_name": "tool_success/prefix_k8_command/train.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "false",
+      "true"
+    ]
+  },
+  "wmc_tool_success_prefix_k8_command_val": {
+    "file_name": "tool_success/prefix_k8_command/val.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "false",
+      "true"
+    ]
+  },
+  "wmc_tool_success_prefix_k8_command_test": {
+    "file_name": "tool_success/prefix_k8_command/test.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "false",
+      "true"
+    ]
+  },
+  "wmc_intervention_status_only_train": {
+    "file_name": "intervention/status_only/train.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "continue",
+      "report_error",
+      "ask_user",
+      "retry"
+    ]
+  },
+  "wmc_intervention_status_only_val": {
+    "file_name": "intervention/status_only/val.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "continue",
+      "report_error",
+      "ask_user",
+      "retry"
+    ]
+  },
+  "wmc_intervention_status_only_test": {
+    "file_name": "intervention/status_only/test.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "continue",
+      "report_error",
+      "ask_user",
+      "retry"
+    ]
+  },
+  "wmc_intervention_prefix_k8_train": {
+    "file_name": "intervention/prefix_k8/train.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "continue",
+      "report_error",
+      "ask_user",
+      "retry"
+    ]
+  },
+  "wmc_intervention_prefix_k8_val": {
+    "file_name": "intervention/prefix_k8/val.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "continue",
+      "report_error",
+      "ask_user",
+      "retry"
+    ]
+  },
+  "wmc_intervention_prefix_k8_test": {
+    "file_name": "intervention/prefix_k8/test.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    },
+    "labels": [
+      "continue",
+      "report_error",
+      "ask_user",
+      "retry"
+    ]
+  }
+}

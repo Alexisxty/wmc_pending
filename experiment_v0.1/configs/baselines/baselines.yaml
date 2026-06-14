@@ -1,0 +1,23 @@
+run:
+  objectives:
+    - next_status
+    - tool_success
+    - intervention
+  methods:
+    - majority
+    - regex_heuristic
+    - tfidf_command_only
+    - tfidf_prefix_k8_command
+
+tfidf:
+  max_features: 200000
+  ngram_range: [1, 2]
+  min_df: 2
+  class_weight: balanced
+  max_iter: 1000
+
+zero_shot:
+  model: Qwen/Qwen3-Coder-30B-A3B-Instruct
+  method: label_likelihood
+  status: planned
+

@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Local editor / OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local workflow tooling
+.spec-workflow/
+AGENTS.local.md
+
+# Data is external and must not be committed.
+data/
+outputs/
+raw/
+raw_logs/
+audit_samples/
+targeted_audit*/
+sample_examples/
+*.jsonl
+*.jsonl.gz
+*.zip
+*.tar
+*.tar.gz
+*.tar.zst
+*.zst
+
+# Secrets and local credentials
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+known_hosts
+*.kdbx
+
+# Model artifacts and generated training outputs
+saves/
+checkpoints/
+wandb/
+mlruns/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+adapter_model.*
+
+# External framework checkout. Keep only VERSION metadata and README.
+third_party/LLaMA-Factory
+
+# Active experiment generated files. Keep directory skeletons via .gitkeep and
+# dataset metadata that LLaMA-Factory needs.
+experiment_v0.1/predictions/**
+!experiment_v0.1/predictions/.gitkeep
+experiment_v0.1/logs/**
+!experiment_v0.1/logs/.gitkeep
+experiment_v0.1/artifacts/**
+!experiment_v0.1/artifacts/.gitkeep
+experiment_v0.1/llamafactory_data/**
+!experiment_v0.1/llamafactory_data/.gitkeep
+!experiment_v0.1/llamafactory_data/dataset_info.json
+!experiment_v0.1/llamafactory_data/README.md
+
+# Legacy local workspace, not part of the clean public branch.
+experiment_v0.1_model_selection/

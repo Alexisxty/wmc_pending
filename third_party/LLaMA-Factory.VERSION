@@ -1,0 +1,20 @@
+path=/public/home/xty/workdir/LLaMA-Factory
+symlink=third_party/LLaMA-Factory
+commit=13170577b2dbde8384ee7cb57eac3943f8faf6d8
+branch=main
+status=
+ M data/c4_demo.jsonl
+ M data/dataset_info.json
+ M pyproject.toml
+ M requirements.txt
+?? README_multimodal_inference.md
+?? data/dataset_info.json.backup
+?? data/panlei_2/
+?? data/schneider_lowvoltage_manual.json
+?? data/schneider_lowvoltage_manual_data/
+?? data/schneider_mediumvoltage_manual.json
+?? data/schneider_mediumvoltage_manual_data/
+?? data/smart_modelcode_qa.json
+?? multimodal_inference_ui.py
+?? run_inference_ui.sh
+?? workdir/

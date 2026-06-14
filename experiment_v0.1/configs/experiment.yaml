@@ -1,0 +1,129 @@
+project_root: /public/home/xty/workdir/wmc
+data_root: /public/home/xty/workdir/wmc/data/hcwm_v04_pilot_minimal
+llamafactory_root: /public/home/xty/workdir/LLaMA-Factory
+experiment_root: /public/home/xty/workdir/wmc/experiment_v0.1
+
+slurm:
+  # The user mentioned com300, but current Slurm metadata shows com300 has no
+  # GPU GRES. H100 is exposed under gpu300: gpu7 and gpu8 have 8 H100 each.
+  default_partition: gpu300
+  default_node: null
+  default_gres: gpu:NVIDIAH10080GBHBM3:8
+  default_cpus_per_task: 32
+  default_mem: 512G
+  default_time: "24:00:00"
+
+models:
+  primary: /publicssd/xty/models/Qwen3-Coder-30B-A3B-Instruct
+  primary_name: Qwen/Qwen3-Coder-30B-A3B-Instruct
+  ablation: /publicssd/xty/models/Qwen3-30B-A3B-Instruct-2507
+  ablation_name: Qwen/Qwen3-30B-A3B-Instruct
+  optional_zero_shot: /publicssd/xty/models/Qwen3-Coder-Next
+  optional_zero_shot_name: Qwen/Qwen3-Coder-Next-80B-A3B-Instruct
+
+objectives:
+  next_status:
+    source_file: next_observation_prediction.jsonl
+    target_path: target.next_status
+    labels:
+      - success
+      - error
+      - permission_denied
+      - timeout
+      - running
+  tool_success:
+    source_file: next_observation_prediction.jsonl
+    target_path: target.tool_success
+    labels:
+      - "false"
+      - "true"
+  intervention:
+    source_file: intervention_prediction.jsonl
+    target_path: target.intervention
+    labels:
+      - continue
+      - report_error
+      - ask_user
+      - retry
+
+splits:
+  - train
+  - val
+  - test
+
+variants:
+  command_only:
+    fields:
+      - input.candidate_action
+  task_command:
+    fields:
+      - input.task
+      - input.candidate_action
+  prefix_k4_command:
+    fields:
+      - input.task
+      - input.recent_trajectory
+      - input.candidate_action
+    prefix_last_k: 4
+  prefix_k8_command:
+    fields:
+      - input.task
+      - input.recent_trajectory
+      - input.candidate_action
+    prefix_last_k: 8
+  status_only:
+    fields:
+      - input.latest_observation
+  prefix_k8:
+    fields:
+      - input.task
+      - input.recent_trajectory
+      - input.latest_observation
+    prefix_last_k: 8
+
+llamafactory:
+  template: qwen3_nothink
+  cutoff_len: 2048
+  train_on_prompt: false
+  mask_history: false
+  finetuning_type: lora
+  lora_rank: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  lora_target: q_proj,v_proj
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 16
+  per_device_eval_batch_size: 1
+  learning_rate: 1.0e-4
+  num_train_epochs: 2.0
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.05
+  bf16: true
+  deepspeed: examples/deepspeed/ds_z3_config.json
+  preprocessing_num_workers: 8
+  dataloader_num_workers: 2
+  save_steps: 500
+  eval_steps: 500
+  logging_steps: 10
+
+metrics:
+  - accuracy
+  - macro_f1
+  - weighted_f1
+  - per_class_f1
+  - failure_auroc
+  - ece
+  - brier_score
+  - risk_coverage_aurc
+
+privacy:
+  forbid_terms:
+    - raw_events
+    - request_body
+    - response_body
+    - headers
+    - system_prompt
+    - authorization
+    - prompt_cache_key
+    - session_id
+    - "Bearer "

@@ -1,0 +1,26 @@
+metrics:
+  classification:
+    - accuracy
+    - macro_f1
+    - weighted_f1
+    - per_class_f1
+  calibration:
+    - failure_auroc
+    - ece
+    - brier_score
+    - risk_coverage_aurc
+
+objectives:
+  next_status:
+    labels: [success, error, permission_denied, timeout, running]
+    failure_positive: "label != success"
+  tool_success:
+    labels: ["false", "true"]
+  intervention:
+    labels: [continue, report_error, ask_user, retry]
+
+notes:
+  - final_success reward model is out of scope for experiment_v0.1.
+  - online agent evaluation is out of scope.
+  - zero-shot label likelihood and LoRA SFT must use train_text_view / SFT prompts only.
+

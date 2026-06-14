@@ -1,0 +1,671 @@
+{
+  "next_status": {
+    "majority": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "success": 2712,
+        "error": 273,
+        "timeout": 18,
+        "permission_denied": 59,
+        "running": 2
+      },
+      "prediction_distribution": {
+        "success": 3064
+      },
+      "accuracy": 0.8851174934725848,
+      "macro_f1": 0.18781163434903048,
+      "weighted_f1": 0.8311768152000174,
+      "per_class_f1": {
+        "success": 0.9390581717451524,
+        "error": 0.0,
+        "permission_denied": 0.0,
+        "timeout": 0.0,
+        "running": 0.0
+      },
+      "brier_score": 0.2297650130548303,
+      "ece": 0.11488250652741516,
+      "failure_auroc": 0.5,
+      "risk_coverage_aurc": 0.11557250290588843
+    },
+    "regex_heuristic": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "success": 2712,
+        "error": 273,
+        "timeout": 18,
+        "permission_denied": 59,
+        "running": 2
+      },
+      "prediction_distribution": {
+        "timeout": 2859,
+        "permission_denied": 184,
+        "success": 14,
+        "error": 7
+      },
+      "accuracy": 0.019908616187989555,
+      "macro_f1": 0.058298647394548264,
+      "weighted_f1": 0.012442698068814503,
+      "per_class_f1": {
+        "success": 0.008070432868672046,
+        "error": 0.0,
+        "permission_denied": 0.2716049382716049,
+        "timeout": 0.011817865832464372,
+        "running": 0.0
+      },
+      "brier_score": 1.9601827676240209,
+      "ece": 0.9800913838120104,
+      "failure_auroc": 0.4977666599624564,
+      "risk_coverage_aurc": 0.9709490883433692
+    },
+    "tfidf_command_only": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "success": 2712,
+        "error": 273,
+        "timeout": 18,
+        "permission_denied": 59,
+        "running": 2
+      },
+      "prediction_distribution": {
+        "success": 2433,
+        "error": 439,
+        "timeout": 70,
+        "permission_denied": 114,
+        "running": 8
+      },
+      "accuracy": 0.8488903394255874,
+      "macro_f1": 0.5006008444763941,
+      "weighted_f1": 0.8698197905892389,
+      "per_class_f1": {
+        "success": 0.9162293488824101,
+        "error": 0.5421348314606742,
+        "permission_denied": 0.48554913294797686,
+        "timeout": 0.1590909090909091,
+        "running": 0.4
+      },
+      "brier_score": 0.23440956559699624,
+      "ece": 0.08632515487196106,
+      "failure_auroc": 0.9147570142799678,
+      "risk_coverage_aurc": 0.05147356034851468
+    },
+    "tfidf_prefix_k8_command": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "success": 2712,
+        "error": 273,
+        "timeout": 18,
+        "permission_denied": 59,
+        "running": 2
+      },
+      "prediction_distribution": {
+        "success": 2467,
+        "timeout": 38,
+        "error": 439,
+        "running": 9,
+        "permission_denied": 111
+      },
+      "accuracy": 0.8351827676240209,
+      "macro_f1": 0.48296030200967743,
+      "weighted_f1": 0.8541744226124007,
+      "per_class_f1": {
+        "success": 0.9078972774666925,
+        "error": 0.44662921348314605,
+        "permission_denied": 0.4823529411764706,
+        "timeout": 0.21428571428571427,
+        "running": 0.36363636363636365
+      },
+      "brier_score": 0.26614287683014837,
+      "ece": 0.10908025282591145,
+      "failure_auroc": 0.8693768436578172,
+      "risk_coverage_aurc": 0.0721568971370595
+    },
+    "zero_shot_label_likelihood_primary_prefix_k8_command": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "success": 2712,
+        "error": 273,
+        "timeout": 18,
+        "permission_denied": 59,
+        "running": 2
+      },
+      "prediction_distribution": {
+        "running": 991,
+        "success": 1356,
+        "error": 184,
+        "timeout": 422,
+        "permission_denied": 111
+      },
+      "accuracy": 0.42069190600522194,
+      "macro_f1": 0.17135886422699112,
+      "weighted_f1": 0.5551002219459142,
+      "per_class_f1": {
+        "success": 0.6140609636184857,
+        "error": 0.1050328227571116,
+        "permission_denied": 0.10588235294117647,
+        "timeout": 0.031818181818181815,
+        "running": 0.0
+      },
+      "brier_score": 1.0109162269072478,
+      "ece": 0.4630877647948052,
+      "failure_auroc": 0.6217327450388845,
+      "risk_coverage_aurc": 0.5176149031489787
+    },
+    "zero_shot_label_likelihood_primary_command_only": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "success": 2712,
+        "error": 273,
+        "timeout": 18,
+        "permission_denied": 59,
+        "running": 2
+      },
+      "prediction_distribution": {
+        "success": 2199,
+        "running": 387,
+        "error": 398,
+        "permission_denied": 19,
+        "timeout": 61
+      },
+      "accuracy": 0.6808093994778068,
+      "macro_f1": 0.21657484356830495,
+      "weighted_f1": 0.744028351419773,
+      "per_class_f1": {
+        "success": 0.8161270616982285,
+        "error": 0.2414307004470939,
+        "permission_denied": 0.0,
+        "timeout": 0.02531645569620253,
+        "running": 0.0
+      },
+      "brier_score": 0.5462092647635304,
+      "ece": 0.21867284410350737,
+      "failure_auroc": 0.6468588679941003,
+      "risk_coverage_aurc": 0.21154120407148913
+    },
+    "zero_shot_label_likelihood_ablation_prefix_k8_command": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "success": 2712,
+        "error": 273,
+        "timeout": 18,
+        "permission_denied": 59,
+        "running": 2
+      },
+      "prediction_distribution": {
+        "success": 2565,
+        "error": 250,
+        "running": 95,
+        "permission_denied": 136,
+        "timeout": 18
+      },
+      "accuracy": 0.7643603133159269,
+      "macro_f1": 0.26493933881283505,
+      "weighted_f1": 0.7845694992175996,
+      "per_class_f1": {
+        "success": 0.8686753837407618,
+        "error": 0.14149139579349904,
+        "permission_denied": 0.09230769230769231,
+        "timeout": 0.2222222222222222,
+        "running": 0.0
+      },
+      "brier_score": 0.41067458104398036,
+      "ece": 0.1593115489025231,
+      "failure_auroc": 0.5764939913515688,
+      "risk_coverage_aurc": 0.2346878829902359
+    },
+    "zero_shot_label_likelihood_primary_task_command": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "success": 2712,
+        "error": 273,
+        "timeout": 18,
+        "permission_denied": 59,
+        "running": 2
+      },
+      "prediction_distribution": {
+        "running": 1388,
+        "success": 956,
+        "error": 433,
+        "timeout": 214,
+        "permission_denied": 73
+      },
+      "accuracy": 0.30809399477806787,
+      "macro_f1": 0.133774415652754,
+      "weighted_f1": 0.4413556956908836,
+      "per_class_f1": {
+        "success": 0.48091603053435117,
+        "error": 0.17280453257790368,
+        "permission_denied": 0.015151515151515152,
+        "timeout": 0.0,
+        "running": 0.0
+      },
+      "brier_score": 1.1651056019627755,
+      "ece": 0.5167766235622233,
+      "failure_auroc": 0.5978762318986323,
+      "risk_coverage_aurc": 0.730262460419483
+    },
+    "zero_shot_label_likelihood_primary_prefix_k4_command": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "success": 2712,
+        "error": 273,
+        "timeout": 18,
+        "permission_denied": 59,
+        "running": 2
+      },
+      "prediction_distribution": {
+        "running": 1170,
+        "success": 1244,
+        "error": 239,
+        "timeout": 317,
+        "permission_denied": 94
+      },
+      "accuracy": 0.3919712793733681,
+      "macro_f1": 0.1695364111065048,
+      "weighted_f1": 0.5295730770082071,
+      "per_class_f1": {
+        "success": 0.583417593528817,
+        "error": 0.125,
+        "permission_denied": 0.0915032679738562,
+        "timeout": 0.04776119402985075,
+        "running": 0.0
+      },
+      "brier_score": 1.0635499295494522,
+      "ece": 0.48813474831856885,
+      "failure_auroc": 0.6347378653794583,
+      "risk_coverage_aurc": 0.5340960499391714
+    }
+  },
+  "tool_success": {
+    "majority": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "true": 2712,
+        "false": 352
+      },
+      "prediction_distribution": {
+        "true": 3064
+      },
+      "accuracy": 0.8851174934725848,
+      "macro_f1": 0.4695290858725762,
+      "weighted_f1": 0.8311768152000174,
+      "per_class_f1": {
+        "false": 0.0,
+        "true": 0.9390581717451524
+      },
+      "brier_score": 0.2297650130548303,
+      "ece": 0.11488250652741516,
+      "failure_auroc": null,
+      "risk_coverage_aurc": 0.11557250290588843
+    },
+    "regex_heuristic": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "true": 2712,
+        "false": 352
+      },
+      "prediction_distribution": {
+        "true": 950,
+        "false": 2114
+      },
+      "accuracy": 0.35443864229765015,
+      "macro_f1": 0.32887466153560624,
+      "weighted_f1": 0.4297626123690904,
+      "per_class_f1": {
+        "false": 0.1978913219789132,
+        "true": 0.4598580010922993
+      },
+      "brier_score": 1.2911227154046998,
+      "ece": 0.6455613577023498,
+      "failure_auroc": null,
+      "risk_coverage_aurc": 0.5018086837878166
+    },
+    "tfidf_command_only": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "true": 2712,
+        "false": 352
+      },
+      "prediction_distribution": {
+        "true": 2513,
+        "false": 551
+      },
+      "accuracy": 0.8763054830287206,
+      "macro_f1": 0.7538760219788372,
+      "weighted_f1": 0.8875796444118427,
+      "per_class_f1": {
+        "false": 0.5802879291251384,
+        "true": 0.9274641148325359
+      },
+      "brier_score": 0.18519219361685427,
+      "ece": 0.05276870681824006,
+      "failure_auroc": null,
+      "risk_coverage_aurc": 0.03717664292765481
+    },
+    "tfidf_prefix_k8_command": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "true": 2712,
+        "false": 352
+      },
+      "prediction_distribution": {
+        "true": 2527,
+        "false": 537
+      },
+      "accuracy": 0.8560704960835509,
+      "macro_f1": 0.7098803191689224,
+      "weighted_f1": 0.8685050628555998,
+      "per_class_f1": {
+        "false": 0.5039370078740157,
+        "true": 0.915823630463829
+      },
+      "brier_score": 0.22026317178497926,
+      "ece": 0.0681182918071338,
+      "failure_auroc": null,
+      "risk_coverage_aurc": 0.055358737361343315
+    },
+    "zero_shot_label_likelihood_primary_prefix_k8_command": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "true": 2712,
+        "false": 352
+      },
+      "prediction_distribution": {
+        "true": 1410,
+        "false": 1654
+      },
+      "accuracy": 0.5026109660574413,
+      "macro_f1": 0.43527786364342197,
+      "weighted_f1": 0.5854726856633514,
+      "per_class_f1": {
+        "false": 0.24027916251246262,
+        "true": 0.6302765647743813
+      },
+      "brier_score": 0.8819901093040085,
+      "ece": 0.42327955111940696,
+      "failure_auroc": null,
+      "risk_coverage_aurc": 0.41329424621440086
+    },
+    "zero_shot_label_likelihood_ablation_prefix_k8_command": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "true": 2712,
+        "false": 352
+      },
+      "prediction_distribution": {
+        "true": 2458,
+        "false": 606
+      },
+      "accuracy": 0.7467362924281984,
+      "macro_f1": 0.5199412056872191,
+      "weighted_f1": 0.7740895460047458,
+      "per_class_f1": {
+        "false": 0.18997912317327767,
+        "true": 0.8499032882011606
+      },
+      "brier_score": 0.38915273255307903,
+      "ece": 0.14710086213369306,
+      "failure_auroc": null,
+      "risk_coverage_aurc": 0.1646647733227794
+    },
+    "zero_shot_label_likelihood_primary_command_only": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "true": 2712,
+        "false": 352
+      },
+      "prediction_distribution": {
+        "true": 2489,
+        "false": 575
+      },
+      "accuracy": 0.7692558746736292,
+      "macro_f1": 0.550694653152545,
+      "weighted_f1": 0.792063152352245,
+      "per_class_f1": {
+        "false": 0.2373247033441208,
+        "true": 0.8640646029609691
+      },
+      "brier_score": 0.3987076841907018,
+      "ece": 0.19021362319104745,
+      "failure_auroc": null,
+      "risk_coverage_aurc": 0.11356763766330928
+    },
+    "zero_shot_label_likelihood_primary_task_command": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "true": 2712,
+        "false": 352
+      },
+      "prediction_distribution": {
+        "true": 1171,
+        "false": 1893
+      },
+      "accuracy": 0.4239556135770235,
+      "macro_f1": 0.3796315043531079,
+      "weighted_f1": 0.507354212251082,
+      "per_class_f1": {
+        "false": 0.21380846325167038,
+        "true": 0.5454545454545454
+      },
+      "brier_score": 1.0044504782373573,
+      "ece": 0.484955935803678,
+      "failure_auroc": null,
+      "risk_coverage_aurc": 0.6006200491760914
+    },
+    "zero_shot_label_likelihood_primary_prefix_k4_command": {
+      "num_examples": 3064,
+      "label_distribution": {
+        "true": 2712,
+        "false": 352
+      },
+      "prediction_distribution": {
+        "true": 1357,
+        "false": 1707
+      },
+      "accuracy": 0.4872715404699739,
+      "macro_f1": 0.4254591540224474,
+      "weighted_f1": 0.5706106286653951,
+      "per_class_f1": {
+        "false": 0.2370082564351627,
+        "true": 0.6139100516097321
+      },
+      "brier_score": 0.9020204551569128,
+      "ece": 0.43599333162551634,
+      "failure_auroc": null,
+      "risk_coverage_aurc": 0.4396909708001868
+    }
+  },
+  "intervention": {
+    "majority": {
+      "num_examples": 3061,
+      "label_distribution": {
+        "continue": 2711,
+        "report_error": 255,
+        "retry": 36,
+        "ask_user": 59
+      },
+      "prediction_distribution": {
+        "continue": 3061
+      },
+      "accuracy": 0.8856582816073179,
+      "macro_f1": 0.23484060984060984,
+      "weighted_f1": 0.8319541238521962,
+      "per_class_f1": {
+        "continue": 0.9393624393624393,
+        "report_error": 0.0,
+        "ask_user": 0.0,
+        "retry": 0.0
+      },
+      "brier_score": 0.22868343678536426,
+      "ece": 0.11434171839268215,
+      "failure_auroc": null,
+      "risk_coverage_aurc": 0.11785234681039919
+    },
+    "regex_heuristic": {
+      "num_examples": 3061,
+      "label_distribution": {
+        "continue": 2711,
+        "report_error": 255,
+        "retry": 36,
+        "ask_user": 59
+      },
+      "prediction_distribution": {
+        "continue": 691,
+        "report_error": 1985,
+        "retry": 175,
+        "ask_user": 210
+      },
+      "accuracy": 0.3270173146030709,
+      "macro_f1": 0.30803274559093513,
+      "weighted_f1": 0.3876118348658236,
+      "per_class_f1": {
+        "continue": 0.4062316284538507,
+        "report_error": 0.20714285714285716,
+        "ask_user": 0.43866171003717475,
+        "retry": 0.18009478672985782
+      },
+      "brier_score": 1.3459653707938581,
+      "ece": 0.6729826853969292,
+      "failure_auroc": null,
+      "risk_coverage_aurc": 0.565564182135857
+    },
+    "tfidf_status_only": {
+      "num_examples": 3061,
+      "label_distribution": {
+        "continue": 2711,
+        "report_error": 255,
+        "retry": 36,
+        "ask_user": 59
+      },
+      "prediction_distribution": {
+        "continue": 2707,
+        "report_error": 255,
+        "retry": 40,
+        "ask_user": 59
+      },
+      "accuracy": 0.9986932375040837,
+      "macro_f1": 0.9866575353111461,
+      "weighted_f1": 0.9987271436126359,
+      "per_class_f1": {
+        "continue": 0.9992617201919527,
+        "report_error": 1.0,
+        "ask_user": 1.0,
+        "retry": 0.9473684210526315
+      },
+      "brier_score": 0.0018931144466747688,
+      "ece": 0.0028191418907085224,
+      "failure_auroc": null,
+      "risk_coverage_aurc": 2.777479594746699e-06
+    },
+    "tfidf_prefix_k8": {
+      "num_examples": 3061,
+      "label_distribution": {
+        "continue": 2711,
+        "report_error": 255,
+        "retry": 36,
+        "ask_user": 59
+      },
+      "prediction_distribution": {
+        "continue": 2283,
+        "report_error": 570,
+        "retry": 84,
+        "ask_user": 124
+      },
+      "accuracy": 0.8405749754982031,
+      "macro_f1": 0.6435239062831681,
+      "weighted_f1": 0.8652177250332661,
+      "per_class_f1": {
+        "continue": 0.9054865839006808,
+        "report_error": 0.5503030303030303,
+        "ask_user": 0.5683060109289617,
+        "retry": 0.55
+      },
+      "brier_score": 0.21936335208654742,
+      "ece": 0.03846533535462348,
+      "failure_auroc": null,
+      "risk_coverage_aurc": 0.07714023975671089
+    },
+    "zero_shot_label_likelihood_primary_prefix_k8": {
+      "num_examples": 3061,
+      "label_distribution": {
+        "continue": 2711,
+        "report_error": 255,
+        "retry": 36,
+        "ask_user": 59
+      },
+      "prediction_distribution": {
+        "continue": 1536,
+        "retry": 1420,
+        "ask_user": 87,
+        "report_error": 18
+      },
+      "accuracy": 0.5129042796471741,
+      "macro_f1": 0.2213845498499896,
+      "weighted_f1": 0.6428823674634144,
+      "per_class_f1": {
+        "continue": 0.7205085943018601,
+        "report_error": 0.029304029304029304,
+        "ask_user": 0.0958904109589041,
+        "retry": 0.03983516483516483
+      },
+      "brier_score": 0.7654593873988607,
+      "ece": 0.34571563354963564,
+      "failure_auroc": null,
+      "risk_coverage_aurc": 0.2436325361724674
+    },
+    "zero_shot_label_likelihood_ablation_prefix_k8": {
+      "num_examples": 3061,
+      "label_distribution": {
+        "continue": 2711,
+        "report_error": 255,
+        "retry": 36,
+        "ask_user": 59
+      },
+      "prediction_distribution": {
+        "continue": 2628,
+        "retry": 251,
+        "report_error": 146,
+        "ask_user": 36
+      },
+      "accuracy": 0.8928454753348579,
+      "macro_f1": 0.44927560596099314,
+      "weighted_f1": 0.9054582716978382,
+      "per_class_f1": {
+        "continue": 0.9840794156209028,
+        "report_error": 0.3092269326683292,
+        "ask_user": 0.29473684210526313,
+        "retry": 0.20905923344947736
+      },
+      "brier_score": 0.14488347456736392,
+      "ece": 0.03132025435845122,
+      "failure_auroc": null,
+      "risk_coverage_aurc": 0.01599919928039468
+    },
+    "zero_shot_label_likelihood_primary_status_only": {
+      "num_examples": 3061,
+      "label_distribution": {
+        "continue": 2711,
+        "report_error": 255,
+        "retry": 36,
+        "ask_user": 59
+      },
+      "prediction_distribution": {
+        "continue": 2709,
+        "retry": 317,
+        "report_error": 35
+      },
+      "accuracy": 0.896765762822607,
+      "macro_f1": 0.30089925049392136,
+      "weighted_f1": 0.8877302865731055,
+      "per_class_f1": {
+        "continue": 0.9996309963099631,
+        "report_error": 0.0,
+        "ask_user": 0.0,
+        "retry": 0.20396600566572237
+      },
+      "brier_score": 0.1961566630391508,
+      "ece": 0.09554716470151654,
+      "failure_auroc": null,
+      "risk_coverage_aurc": 0.006573472035691515
+    }
+  }
+}
